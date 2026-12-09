@@ -1,0 +1,13 @@
+.belle-portraits { display: flex; align-items: flex-start; gap: 1rem; margin: 1.5rem 0; }
+#main-wrapper .belle-portraits img { width: 100%; max-height: 650px; object-fit: contain; margin: 0; }
+.belle-portraits > * { flex: 1; min-width: 0; }
+.belle-stack, .belle-single { margin: 1.5rem 0 2rem; }
+.belle-stack { position: relative; display: grid; isolation: isolate; margin-right: 8px; cursor: pointer; }
+.belle-stack::before, .belle-stack::after { content: ''; position: absolute; inset: 0; border: 1px solid #777; border-radius: .7rem; background: #303033; z-index: -1; transform: translate(8px,8px); pointer-events: none; }
+.belle-stack::after { transform: translate(4px,4px); }
+#main-wrapper .belle-stack > .belle-sheet { grid-area: 1 / 1; visibility: hidden; margin: 0; min-width: 0; }
+#main-wrapper .belle-stack > .belle-sheet.is-active { visibility: visible; }
+#main-wrapper .belle-stack img, #main-wrapper .belle-single img { display: block; width: 100%; height: auto; max-height: 650px; object-fit: contain; margin: 0; border-radius: .7rem; background: #151517; }
+.belle-stack .stack-count { position: absolute; right: .75rem; top: .75rem; padding: .2rem .5rem; border-radius: .3rem; background: #000b; color: white; font-size: .8rem; pointer-events: none; }
+.belle-stack:focus-visible { outline: 2px solid white; outline-offset: 12px; }
+@media(max-width:600px) { .belle-portraits { flex-wrap: wrap; } .belle-portraits > * { flex-basis: 45%; } }

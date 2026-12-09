@@ -1,0 +1,23 @@
+projects:
+  - title: Belle Haven Tree Planting Prioritization
+    summary: Mapping opportunities for a more equitable urban forest.
+    url: /projects/belle-haven-tree-planting/
+    image: /assets/img/previews/belle-haven.jpg
+  - title: Hadly Lab Research Internship
+    summary: Fieldwork, morphology, and environmental research.
+    url: /projects/hadly-lab-research/
+    image: /assets/img/previews/hadly.jpg
+  - title: Stanford Wildlife Map
+    summary: Explore campus biodiversity through iNaturalist observations.
+    url: /projects/stanford-wildlife/
+    image: /assets/img/previews/lichens.jpg
+gallery:
+  - title: Life after the rain
+    summary: A millipede near Lake Lagunita.
+    image: /assets/img/previews/millipede.jpg
+  - title: A closer look
+    summary: Lichens on a fallen live oak.
+    image: /assets/img/previews/lichens.jpg
+  - title: Along the coast
+    summary: Ocean surf at Halfmoon Bay.
+    image: /assets/img/previews/ocean.jpg

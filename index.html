@@ -3,16 +3,40 @@ layout: default
 # Index page
 ---
 
-<section class="px-xl-1">
+<section class="home-introduction px-xl-1">
   <div class="content">
     <h1>Introduction</h1>
 
-    <p>I'm a student at Stanford studying Earth Systems.</p>
+    <p>I am a Senior at Stanford studying Earth Systems interested in understanding and portraying the natural world.</p>
 
-    <p>I enjoy the natural world and am interested in how we interact with and affect the environment.</p>
-
-    <p>I have been doing ballet since I was 8.</p>
-
-    <p>This website is a collection of things I've done and ideas that I want to write down.</p>
   </div>
 </section>
+
+<link rel="stylesheet" href="{{ '/assets/css/home-carousels.css' | relative_url }}?v=cohesive-stack-2">
+<div class="home-carousels">
+  <section class="home-carousel" aria-label="Featured projects">
+    <div class="carousel-heading"><h2><a href="{{ '/projects/' | relative_url }}">Projects <small aria-hidden="true">&rarr;</small></a></h2></div>
+    <div class="carousel-track" tabindex="0">
+      {% for item in site.data.home_previews.projects %}
+      <a class="carousel-card" href="{{ item.url | relative_url }}" style="--preview-image: url('{{ item.image | relative_url }}')"><span class="carousel-copy"><strong>{{ item.title }}</strong><span>{{ item.summary }}</span></span></a>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="home-carousel" aria-label="Gallery highlights">
+    <div class="carousel-heading"><h2><a href="{{ '/gallery/' | relative_url }}">Gallery <small aria-hidden="true">&rarr;</small></a></h2></div>
+    <div class="carousel-track" tabindex="0">
+      {% for item in site.data.home_previews.gallery %}
+      <a class="carousel-card" href="{{ '/gallery/' | relative_url }}" style="--preview-image: url('{{ item.image | relative_url }}')"><span class="carousel-copy"><strong>{{ item.title }}</strong><span>{{ item.summary }}</span></span></a>
+      {% endfor %}
+    </div>
+  </section>
+  <section class="home-carousel" aria-label="Recent blog posts">
+    <div class="carousel-heading"><h2><a href="{{ '/blog/' | relative_url }}">Blog <small aria-hidden="true">&rarr;</small></a></h2></div>
+    <div class="carousel-track" tabindex="0">
+      {% for post in site.posts limit: 6 %}
+      <a class="carousel-card blog-preview" href="{{ post.url | relative_url }}"><span class="carousel-copy"><small>{{ post.date | date: '%B %d, %Y' }}</small><strong>{{ post.title | escape }}</strong><span>{{ post.description | default: post.excerpt | strip_html | truncate: 180 }}</span></span></a>
+      {% else %}<p class="carousel-card">Writing coming soon.</p>{% endfor %}
+    </div>
+  </section>
+</div>
+<script defer src="{{ '/assets/js/home-carousels.js' | relative_url }}"></script>

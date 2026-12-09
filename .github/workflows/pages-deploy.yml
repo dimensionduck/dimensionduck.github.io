@@ -1,5 +1,7 @@
 name: "Build and Deploy"
 on:
+  schedule:
+    - cron: '23 9 * * *'
   push:
     branches:
       - main
@@ -38,6 +40,14 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Refresh saved campus observations
+        run: node tools/refresh-wildlife.mjs
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1

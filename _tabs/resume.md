@@ -1,85 +1,34 @@
 ---
 title: Resume
 icon: fas fa-file-lines
-order: 4
+order: 1
 ---
 
-## Education
+<link rel="stylesheet" href="{{ '/assets/css/resume.css' | relative_url }}">
 
-**Stanford University**  
-Earth Systems, GPA 3.6  
-Stanford, CA  
-Expected June 2027
+<div class="resume-page">
+<p class="resume-summary">Earth Systems student at Stanford with a minor in Data Science and experience in environmental research, water policy, field sampling, GIS, and R-based analysis. Interested in sustainability, conservation, resource management, and the relationships between people and natural systems.</p>
+<nav class="resume-nav" aria-label="Resume sections"><a href="#education">Education</a><a href="#research-environmental-experience">Research</a><a href="#selected-projects">Projects</a><a href="#presentations-publications">Presentations</a><a href="#skills">Skills</a><a href="#work-leadership-service">Work &amp; Service</a></nav>
 
-Relevant coursework: Probability, Linear Algebra, Statistics for Biology, C++ Programming Abstractions, Economics, General and Organic Chemistry, Genetics, Terrestrial Ecosystems and Conservation, Introduction to GIS, and Science for Sustainable Solutions.
-
-## Experience
-
-**Bill Lane Center**  
-Research Assistant, Groundwater Demand Management Project  
-Stanford, CA  
-June 2025 to September 2025
-
-- Analyzed trends in water usage and governance structures across more than 80 hydrological basins in California within an environmental science framework.
-- Consolidated and reorganized large datasets from the California Department of Water to align with recently published studies using R and Excel.
-- Conducted in-depth review of groundwater demand management in basins of interest to key industry stakeholders.
-
-**Hadly Lab**  
-Research Assistant  
-Stanford, CA  
-June 2024 to September 2024
-
-- Reviewed existing literature to identify and refine best-practice research methodologies for field and lab work.
-- Used R to establish trends in *Ephydra gracilis* morphology from specimen and water-quality data spanning 40 years.
-- Conducted extraction, sequencing, and analysis of genetic material to help construct a phylogenetic tree.
-
-**Tutu2you**  
-Co-Founder  
-Online  
-2020 to Present
-
-- Improved workflow by implementing automated generation of work orders in place of manual data entry.
-- Coordinated international shipping, packaging, labeling, and customs for orders contributing to $45,000 in revenue.
-- Managed custom client orders and customer communication, helping maintain a 5/5 average store rating.
-
-**United Ballet Theater**  
-Trainee  
-Orlando, FL  
-August 2022 to May 2023
-
-- Performed in classical ballets including *The Nutcracker*, *Napoli*, *Le Corsaire*, and *Carousel*.
-- Appeared as a guest dancer in nonprofit fundraisers and at local ballet schools.
-- Represented the company in the USA International Ballet Competition.
-
-## Leadership
-
-**Cardinal Ballet Company**  
-Socials Coordinator  
-August 2024 to June 2025
-
-- Built a stronger sense of community through welcoming and inclusive events.
-- Promoted upcoming events through weekly socials emails.
-- Helped organize events including cast parties, Secret Santa, picnics, and company retreat activities.
-
-**Sunny Youth Club**  
-Mentor  
-2018 to 2021
-
-- Guided students ages 11 to 14 in media literacy, writing, and reading comprehension.
-- Designed questions to assess skill mastery.
-- Led groups of 5 to 8 students across more than 400 hours of consistent weekly instruction over three years.
-
-## Skills and Interests
-
-- Software and productivity tools: Word, Excel, PowerPoint
-- Programming languages: R, C++, Java, VBA, SQL
-- Laboratory and analytical tools: laboratory skills, ImageJ, image processing tools
-- Environmental science: biology, ecology, wildlife biology
-- Creative skills: content creation, Canva, ballet
-
-## Certifications and Recognition
-
-- PVSA Silver, 2018 to 2021, 500 hours
-- Toshiba/NSTA ExploraVision Honorable Mention
-- American Ballet Theater Certified Teacher
-- CFA Sustainable Investing Certificate
+<section id="education"><h2>Education</h2><article class="resume-entry"><header><div><h3>Stanford University</h3><p class="resume-role">Earth Systems major, Data Science minor</p></div><p class="resume-meta">September 2023 - June 2027<br>Stanford, CA</p></header><p><strong>Methods:</strong> GIS, Terrestrial Ecosystems &amp; Conservation, Research in Ecology, Sustainable Cities, Climate 101.</p><details><summary>Additional coursework</summary><p>Economics, general and organic chemistry, genetics, Science for Sustainable Solutions, Introduction to Justice, probability, Statistics for Biology, linear and multivariate algebra, Python, and C++.</p></details></article></section>
+<section id="research-environmental-experience"><h2>Research &amp; Environmental Experience</h2>
+<article class="resume-entry"><header><div><h3>Arizona Department of Environmental Quality</h3><p class="resume-role">Permit Review Intern, Surface Water Protection Division</p></div><p class="resume-meta">June - September 2026<br>Tucson, AZ</p></header><ul><li>Reviewed surface-water discharge permits for eight facilities against EPA NPDES guidelines.</li><li>Synthesized permit limits, application materials, and administrative documentation in Google Data Studio.</li><li>Presented findings to the division and delivered a final report identifying areas for improvement.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Bill Lane Center</h3><p class="resume-role">Research Assistant, Groundwater Demand Management</p></div><p class="resume-meta">June - September 2025<br>Stanford, CA</p></header><ul><li>Reviewed groundwater demand-management literature, regulations, and reporting frameworks across California.</li><li>Analyzed more than 1,500 proposed water-management actions across 80 basins using R and Excel, examining relationships with governance structures.</li><li>Synthesized expert interviews on implementation challenges, stakeholder dynamics, and decision-making constraints.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Hadly Lab</h3><p class="resume-role">Research Assistant, Ephydra Morphology Research</p></div><p class="resume-meta">June - September 2024<br>Stanford, CA</p></header><ul><li>Refined field and laboratory methods through scientific literature review; collected water samples and fly specimens in protected areas and remediated salt-mining sites.</li><li>Imaged and measured 83 specimens using ImageJ; analyzed 40 years of specimen and water-quality data in R for salinity-linked morphological trends.</li><li>Extracted, sequenced, and analyzed genetic material using PCR and gel electrophoresis to support phylogenetic analysis.</li></ul></article>
+</section>
+<section id="selected-projects"><h2>Selected Projects</h2>
+<article class="resume-entry"><header><div><h3>Canopy</h3><p class="resume-role">Belle Haven Tree Planting Prioritization</p></div><p class="resume-meta">April - June 2026<br>Menlo Park, CA</p></header><ul><li>Mapped canopy and land cover at 0.5-meter resolution using QGIS and near-infrared satellite imagery.</li><li>Built raster and vector workflows measuring 19% canopy cover across a one-square-kilometer study area.</li><li>Developed a planting-priority model using proximity to bus stops, crosswalks, and sidewalks.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Independent Research</h3><p class="resume-role">Distribution of Bioturbators Along an Estuarine System</p></div><p class="resume-meta">September - December 2025<br>Queensland, Australia</p></header><ul><li>Designed a research question and field methods informed by peer-reviewed studies.</li><li>Collected pore water, soil cores, and burrow measurements along spatial gradients; assessed sediment water content, granularity, and organic material.</li><li>Used R to examine relationships between environmental variables and species distribution and function.</li></ul></article>
+<article class="resume-entry"><header><div><h3>James Dyson Design Competition</h3><p class="resume-role">Ergonomic Weeding and Harvesting Tool</p></div><p class="resume-meta">June - July 2024<br>Remote</p></header><ul><li>Contributed to a bicycle modification intended to improve agricultural weeding and harvesting ergonomics.</li><li>Used Rapid Entire Body Assessment (REBA) to compare the design with existing practices.</li><li>Produced and narrated the submission video explaining the motivation, design process, and potential impact.</li></ul></article>
+</section>
+<section id="presentations-publications"><h2>Presentations &amp; Publications</h2><ul class="resume-publications"><li><strong>Salinity is associated with habitat use and mitochondrial lineage diversity in halophilic Ephydra flies</strong><br><em>Hydrobiologia</em>, under review as of August 2026.</li><li><strong>Distribution of Macrofaunal Bioturbators along an Estuarine Mangrove System</strong><br>BOSP Conclusion Seminar, December 2025.</li><li><strong>Managing Groundwater Demand in California</strong><br>Bill Lane Center American West seminar series, October 2025.</li><li><strong>Salinity Dependent Variations in Ephydra Morphology</strong><br>SDSS Undergraduate Research Symposium, October 2024.</li></ul></section>
+<section id="skills"><h2>Skills</h2><dl class="resume-skills"><div><dt>Data &amp; Analysis</dt><dd>R, Python, C++, Java, SQL, Excel, GIS</dd></div><div><dt>Field &amp; Environmental</dt><dd>Water-quality sampling, specimen collection, field research</dd></div><div><dt>Research &amp; Technical</dt><dd>Literature and policy review, technical writing, ImageJ, PCR, gel electrophoresis</dd></div><div><dt>Software &amp; Creative</dt><dd>Microsoft Office, GitHub, DaVinci Resolve, Canva</dd></div></dl></section>
+<section id="work,-leadership-service"><h2>Work, Leadership &amp; Service</h2>
+<article class="resume-entry"><header><div><h3>Tutu2you</h3><p class="resume-role">Co-Founder</p></div><p class="resume-meta">2020 - Present<br>Online</p></header><ul><li>Automated work-order generation to reduce manual data entry.</li><li>Coordinated international shipping, packaging, labeling, and customs for orders totaling $60,000 in revenue.</li><li>Maintained a 5/5 Etsy rating through responsive service and custom-order fulfillment.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Stanford University, Math 19</h3><p class="resume-role">Grader</p></div><p class="resume-meta">September - December 2024<br>Stanford, CA</p></header><ul><li>Graded weekly homework for more than 220 students during a 10-week quarter.</li><li>Applied consistent grading standards and worked with the instructor to resolve questions fairly.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Cardinal Ballet Company</h3><p class="resume-role">Socials Coordinator</p></div><p class="resume-meta">August 2024 - June 2025<br>Stanford, CA</p></header><ul><li>Organized inclusive company events and promoted activities through weekly emails.</li></ul></article>
+<article class="resume-entry"><header><div><h3>United Ballet Theater</h3><p class="resume-role">Trainee</p></div><p class="resume-meta">August 2022 - May 2023<br>Orlando, FL</p></header><ul><li>Performed in classical ballet productions and nonprofit fundraisers; represented the company at the USA International Ballet Competition.</li></ul></article>
+<article class="resume-entry"><header><div><h3>Sunny Youth Club</h3><p class="resume-role">Mentor</p></div><p class="resume-meta">2018 - 2021<br>Online</p></header><ul><li>Taught vocabulary, media literacy, reading comprehension, and writing to students ages 11-14.</li><li>Led groups of five to eight students through more than 400 hours of instruction over three years.</li></ul></article>
+</section>
+<section><h2>Certifications &amp; Recognition</h2><ul><li>Kaggle BirdCLEF+ 2026 Silver Medal</li><li>CFA Sustainable Investing Certificate</li><li>American Ballet Theater Certified Teacher</li><li>Toshiba/NSTA ExploraVision Honorable Mention, twice</li><li>President's Volunteer Service Award, Silver, 2018-2021 (500 hours)</li></ul></section>
+</div>

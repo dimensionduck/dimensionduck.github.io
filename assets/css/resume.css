@@ -1,0 +1,21 @@
+.resume-page { max-width: 1080px; }
+.resume-summary { max-width: 75ch; font-size: 1.05rem; line-height: 1.7; }
+.resume-nav { display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1.5rem 0 2rem; font-size: .9rem; }
+.resume-page section { margin: 2.5rem 0; scroll-margin-top: 1rem; }
+.resume-page h2 { margin: 0 0 1rem; font-size: 1.45rem; }
+.resume-entry { padding: 1.25rem 1.5rem; margin: 0 0 1rem; border: 1px solid #ffffff26; border-radius: .6rem; background: #202023b8; }
+.resume-entry header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: .75rem; }
+#main-wrapper .resume-entry h3 { font-size: 1.15rem; margin: 0 0 .3rem; color: #fff; }
+#main-wrapper .resume-entry .resume-role { margin: 0; line-height: 1.5; }
+#main-wrapper .resume-entry .resume-meta { flex-shrink: 0; margin: 0; text-align: right; font-size: .85rem; line-height: 1.6; color: #c4c4ca; }
+.resume-entry ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+.resume-entry li { margin: .4rem 0; line-height: 1.6; }
+.resume-entry > p { margin-bottom: .5rem; }
+.resume-entry summary { cursor: pointer; font-size: .9rem; }
+.resume-entry details p { margin-top: .5rem; }
+.resume-publications { padding-left: 1.2rem; }
+.resume-publications li { margin: 1rem 0; line-height: 1.6; }
+.resume-skills { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 2rem; }
+.resume-skills dt { color: #fff; margin-bottom: .3rem; }
+.resume-skills dd { margin: 0; line-height: 1.6; }
+@media(max-width:650px) { .resume-entry { padding: 1rem; } .resume-entry header { flex-direction: column; gap: .5rem; } #main-wrapper .resume-entry .resume-meta { text-align: left; } .resume-skills { grid-template-columns: 1fr; } }

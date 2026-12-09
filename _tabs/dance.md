@@ -8,24 +8,49 @@ order: 3
   .dance-video-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-    margin-top: 1.5rem;
+    gap: 1rem;
+    margin-top: 0;
+    align-items: start;
+  }
+
+  #main-wrapper .dance-video-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #555;
+    border-radius: .75rem;
+    background: rgba(24, 24, 27, .85);
+    color: white;
+  }
+
+  #main-wrapper .dance-video-card:hover { border-color: white; }
+
+  #main-wrapper .dance-video-card .shimmer,
+  #main-wrapper .dance-video-card .popup {
+    display: block;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
   }
 
   .dance-video-trigger {
     position: relative;
     display: block;
     width: 100%;
+    aspect-ratio: 16 / 9;
     padding: 0;
     border: 0;
     background: transparent;
     cursor: pointer;
   }
 
-  .dance-video-card img {
+  #main-wrapper .dance-video-card img {
     width: 100%;
+    height: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    margin: 0;
     display: block;
-    border-radius: 0.75rem;
+    border-radius: 0;
   }
 
   .dance-video-trigger::after {
@@ -45,8 +70,11 @@ order: 3
     font-size: 1.2rem;
   }
 
-  .dance-video-card p {
-    margin: 0.75rem 0 0;
+  #main-wrapper .dance-video-card p {
+    margin: 0;
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+    line-height: 1.5;
   }
 
   @media (max-width: 768px) {
