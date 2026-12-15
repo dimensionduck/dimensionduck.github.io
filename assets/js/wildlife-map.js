@@ -48,9 +48,9 @@
     map.panInsideBounds(viewBounds,{animate:false});
   }
   constrainView();
-  L.tileLayer('https://basemaps.cartocdn.com/rastertiles/light_nolabels/{z}/{x}/{y}.png?key=cb1_5la7_1_f89feae1780fa2ee77726db3', {
+  L.tileLayer('https://basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}.png', {
     maxZoom:20, attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-  }).on('tileerror', () => { $('wildlife-status').textContent='Basemap tile unavailable. Observation filters remain usable; check the CARTO key or network.'; }).addTo(map);
+  }).on('tileerror', () => { $('wildlife-status').textContent='Basemap tile unavailable. Observation filters remain usable; check your network or reload the page.'; }).addTo(map);
   const areaLayers=[];
   let selectedAreaId='';
   areas.forEach(area => {

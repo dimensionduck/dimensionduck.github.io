@@ -86,8 +86,8 @@ order: 3
 
 <div class="dance-video-grid">
   <div class="dance-video-card">
-    <button class="dance-video-trigger" type="button" data-video-url="https://www.youtube.com/watch?v=2uGS1ruqipc">
-      <img src="https://img.youtube.com/vi/2uGS1ruqipc/hqdefault.jpg" alt="Satanella Pas de Deux at UBC">
+    <button class="dance-video-trigger" type="button" data-video-url="https://www.youtube.com/watch?v=qe0ihdCimOo">
+      <img src="https://img.youtube.com/vi/qe0ihdCimOo/hqdefault.jpg" alt="Satanella Pas de Deux at UBC">
     </button>
     <p>Satanella Pas de Deux at UBC</p>
   </div>

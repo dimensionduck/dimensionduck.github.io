@@ -33,7 +33,7 @@ toc: false
 </div>
 
 <script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
-<script defer src="{{ '/assets/js/wildlife-map.js' | relative_url }}?v=map-controls-2"></script>
+<script defer src="{{ '/assets/js/wildlife-map.js' | relative_url }}?v=basemap-fix-3"></script>
 
 <!--
 
