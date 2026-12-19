@@ -64,5 +64,9 @@
     <button type="button" class="btn btn-link text-decoration-none" id="search-cancel">
       {{- site.data.locales[include.lang].search.cancel -}}
     </button>
+    <button type="button" class="btn btn-sm btn-outline-secondary" id="language-toggle" hidden>
+      <span lang="zh-Hans">&#20013;&#25991;</span>
+    </button>
   </div>
 </header>
+<script defer src="{{ '/assets/js/interface-language.js' | relative_url }}"></script>
